@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Book Progress Tracker API
 A lightweight, high-performance backend API designed for Library Management Systems (LMS) and reading platforms. This system allows authenticated users to seamlessly log, update, and manage their personal reading progression across an entire library database without losing historical data.
 
@@ -28,3 +29,7 @@ Architectural Note: > This iteration of the project intentionally utilizes a Dir
 Repositories, Services, and Controllers were explicitly omitted in this phase to keep data processing highly direct and lightweight. This codebase serves as the structural baseline before refactoring into a decoupled 3-tier architecture (Repository-Service-Controller pattern) in future iterations.
 
 This is ready to copy and paste right into your project files, bro! It frames your design choices perfectly and shows any developer exactly what you built.
+=======
+# lms-core-backend
+A FastAPI and SQLAlchemy backend API for tracking user reading progress with built-in validation and data isolation.
+>>>>>>> 7dd02da302f91bc1913f723a2c6acf78374d660e
