@@ -28,7 +28,7 @@ Architectural Note: > This iteration of the project intentionally utilizes a Dir
 
 Repositories, Services, and Controllers were explicitly omitted in this phase to keep data processing highly direct and lightweight. This codebase serves as the structural baseline before refactoring into a decoupled 3-tier architecture (Repository-Service-Controller pattern) in future iterations.
 
-This is ready to copy and paste right into your project files, bro! It frames your design choices perfectly and shows any developer exactly what you built.
+
 =======
 # lms-core-backend
 A FastAPI and SQLAlchemy backend API for tracking user reading progress with built-in validation and data isolation.
